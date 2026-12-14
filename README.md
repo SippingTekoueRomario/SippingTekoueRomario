@@ -1,16 +1,24 @@
-## Hi there 👋
+# Sipping Tekoue Romario | JAIEA TECHNOLOGY GROUP 👋
 
-<!--
-**SippingTekoueRomario/SippingTekoueRomario** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Chief Technology Officer (CTO) at JAIEA TECHNOLOGY GROUP**
+**Official GitHub of JAIEA Group**
 
-Here are some ideas to get you started:
+I lead technology, product strategy, and engineering for JAIEA TECHNOLOGY GROUP — building software that solves real-life problems in Cameroon, Africa, and beyond.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Apps Built at JAIEA TECHNOLOGY GROUP
+- **TACC Hymn Book** — 1,000+ hymns offline, no ads. Live on Google Play.
+- **Lost Docky** — Find and recover lost documents. Live on Google Play.
+- **RentKonet CM** — Rental platform connecting tenants, landlords & agents. To be launched.
+
+### 🛠️ What We Do
+- Mobile App Development
+- AI-Powered Automation & Software Solutions
+- Website Development, Branding & Graphic Design
+- IT Training & Digital Literacy
+- JAIEA Media, JAIEA Print & IT Services
+
+###📫 Connect
+- Website: https://jaieatech.com
+- Email: groupjaiea@gmail.com
+
+Building scalable, practical technology that empowers individuals, businesses, and communities.
